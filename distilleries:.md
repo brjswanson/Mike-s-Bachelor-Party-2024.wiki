@@ -1,4 +1,4 @@
-II. Distilleries:
+
 
 1. [Old Forester.pdf](https://github.com/brjswanson/Mike-s-Bachelor-Party-2024/files/14004049/Old.Forester.pdf)
 
